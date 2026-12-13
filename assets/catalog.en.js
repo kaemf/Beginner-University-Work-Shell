@@ -469,6 +469,61 @@ window.CATALOG_EN = {
           'edges; a 440px form did not fit into 375. All seven screens checked at 375px — no ' +
           'overflow, no field under 16px, no button under 32px'
       ]
+    },
+
+    'structured-data': {
+      title: 'Structured Data (list and table)',
+      description: 'An expanded version of the list and table exercise: JSON-driven rendering, TypeScript logic, and viewer/zoom modules.',
+      note: 'A standalone follow-up to “List and table” with TypeScript sources and compiled dist/.',
+      pages: ['List', 'Table'],
+      history: [
+        'Published in the standalone Structured-Data repository',
+        'Imported into the archive shell without altering original files'
+      ]
+    },
+
+    'auto-school': {
+      title: 'Drive — Auto School',
+      description: 'A multi-section driving school promo page with license categories (A/B/C), local illustrations, and JavaScript / TypeScript scripts.',
+      note: 'Static frontend with bundled images and a local users.json fixture.',
+      pages: ['Drive'],
+      history: [
+        'Published in the standalone Auto-School repository',
+        'Imported into the archive shell'
+      ]
+    },
+
+    'sra': {
+      title: 'SRA',
+      description: 'A small web page with TypeScript / JavaScript logic and custom styling.',
+      note: 'The committed node_modules/ directory was excluded during import.',
+      pages: ['SRA'],
+      history: [
+        'Published in the standalone SRA repository',
+        'Imported into the archive shell (without node_modules/)'
+      ]
+    },
+
+    'source': {
+      title: 'Information Quality (Source)',
+      description: 'A multi-page educational site about information quality: landing page and four topic subpages sharing common stylesheets.',
+      note: '.DS_Store metadata files were excluded during import.',
+      pages: ['Information Quality', 'Section 1', 'Section 2', 'Section 3', 'Section 4'],
+      history: [
+        'Published in the standalone Source repository',
+        'Imported into the archive shell'
+      ]
+    },
+
+    'landing-page': {
+      title: 'Landing Page (Challenge)',
+      description: 'A promo landing page layout featuring a smartphone mockup and JavaScript / TypeScript interactions.',
+      note: '.DS_Store metadata files were excluded during import.',
+      pages: ['Challenge'],
+      history: [
+        'Published in the standalone Landing-Page repository',
+        'Imported into the archive shell'
+      ]
     }
   }
 };

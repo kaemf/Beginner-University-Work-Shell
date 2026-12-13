@@ -439,6 +439,100 @@ window.CATALOG = {
         { d: "13.08.2026", t: "Новий порт перемальовано при незмінній логіці: усі дев'ять екранів, маршрути й перевірки ті самі, змінена лише подача. Замість авторських стилів власна таблиця — сітка карток із ціною крупно, форми карткою з тінню, липка навігація пігулками, повідомлення кольоровими плашками замість червоного й синього тексту. З розмітки прибрані вписані в атрибут стилі, інакше CSS до них не дотягувався; іконки-картинки на картках стали підписами «Купити», «Редагувати», «Видалити»", archive: true },
         { d: "13.08.2026", t: "Порт вичищено під телефон: екран входу єдиний, де поле обгорнуте класом, а не id, — його поля лишалися 14px і iOS сам наближав сторінку при фокусі; «Мої товари» малюються поза .main, і картки лягали впритул до країв; форма завширшки 440px не влазила в 375. Перевірено всі сім екранів на 375px — переповнення немає, поля не менші за 16px, кнопки не нижчі за 32px", archive: true }
       ]
+    },
+    {
+      id: "structured-data",
+      category: "personal",
+      title: "Structured Data (список і таблиця)",
+      description: "Розширена версія вправи зі списком і таблицею: динамічний рендеринг із JSON, логіка на TypeScript і модулі перегляду та масштабування.",
+      path: "projects/personal/structured-data",
+      entry: "list.html",
+      status: "live",
+      tech: ["HTML", "CSS", "JavaScript", "TypeScript", "JSON"],
+      origin: { github: "https://github.com/kaemf/Structured-Data" },
+      pages: [
+        { file: "list.html", title: "Список" },
+        { file: "table.html", title: "Таблиця" }
+      ],
+      note: "Окреме продовження вправи «Список і таблиця» із TypeScript-вихідниками та зібраним dist/.",
+      history: [
+        { d: "18.08.2024", t: "Опубліковано в окремому репозиторії Structured-Data" },
+        { d: "13.12.2026", t: "Перенесено до оболонки архіву без зміни оригінальних файлів", archive: true }
+      ]
+    },
+    {
+      id: "auto-school",
+      category: "personal",
+      title: "Автошкола «Драйв»",
+      description: "Багатосекційна промо-сторінка автошколи з вибором категорій (A/B/C), ілюстраціями та сценаріями на JavaScript / TypeScript.",
+      path: "projects/personal/auto-school",
+      entry: "index.html",
+      status: "live",
+      tech: ["HTML", "CSS", "JavaScript", "TypeScript"],
+      origin: { github: "https://github.com/kaemf/Auto-School" },
+      pages: [{ file: "index.html", title: "Драйв" }],
+      note: "Статичний фронтенд із локальними зображеннями та JSON-фікстурою users.json.",
+      history: [
+        { d: "01.07.2024", t: "Опубліковано в окремому репозиторії Auto-School" },
+        { d: "13.12.2026", t: "Перенесено до оболонки архіву", archive: true }
+      ]
+    },
+    {
+      id: "sra",
+      category: "personal",
+      title: "SRA",
+      description: "Невелика вебсторінка з логікою на TypeScript / JavaScript і власними стилями.",
+      path: "projects/personal/sra",
+      entry: "index.html",
+      status: "live",
+      tech: ["HTML", "CSS", "JavaScript", "TypeScript"],
+      origin: { github: "https://github.com/kaemf/SRA" },
+      pages: [{ file: "index.html", title: "SRA" }],
+      note: "При перенесенні з оригінального репозиторію виключено папку node_modules/.",
+      history: [
+        { d: "17.10.2023", t: "Опубліковано в окремому репозиторії SRA" },
+        { d: "13.12.2026", t: "Перенесено до оболонки архіву (без node_modules/)", archive: true }
+      ]
+    },
+    {
+      id: "source",
+      category: "personal",
+      title: "Якість інформації (Source)",
+      description: "Навчальний багатосторінковий сайт про якість інформації: головна сторінка та чотири тематичні підсторінки зі спільними стилями.",
+      path: "projects/personal/source",
+      entry: "index.html",
+      status: "live",
+      tech: ["HTML", "CSS"],
+      origin: { github: "https://github.com/kaemf/Source" },
+      pages: [
+        { file: "index.html", title: "Якість інформації" },
+        { file: "data/shared/first.html", title: "Розділ 1" },
+        { file: "data/shared/second.html", title: "Розділ 2" },
+        { file: "data/shared/third.html", title: "Розділ 3" },
+        { file: "data/shared/fourth.html", title: "Розділ 4" }
+      ],
+      note: "При перенесенні видалено службові файли .DS_Store.",
+      history: [
+        { d: "17.10.2023", t: "Опубліковано в окремому репозиторії Source" },
+        { d: "13.12.2026", t: "Перенесено до оболонки архіву", archive: true }
+      ]
+    },
+    {
+      id: "landing-page",
+      category: "personal",
+      title: "Landing Page (Challenge)",
+      description: "Верстка промо-лендингу з ілюстрацією смартфона та інтерактивною логікою на JavaScript / TypeScript.",
+      path: "projects/personal/landing-page",
+      entry: "index.html",
+      status: "live",
+      tech: ["HTML", "CSS", "JavaScript", "TypeScript"],
+      origin: { github: "https://github.com/kaemf/Landing-Page" },
+      pages: [{ file: "index.html", title: "Challenge" }],
+      note: "При перенесенні видалено службові файли .DS_Store.",
+      history: [
+        { d: "17.10.2023", t: "Опубліковано в окремому репозиторії Landing-Page" },
+        { d: "13.12.2026", t: "Перенесено до оболонки архіву", archive: true }
+      ]
     }
   ]
 };
