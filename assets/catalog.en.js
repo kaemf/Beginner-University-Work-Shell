@@ -470,18 +470,6 @@ window.CATALOG_EN = {
           'overflow, no field under 16px, no button under 32px'
       ]
     },
-
-    'structured-data': {
-      title: 'Structured Data (list and table)',
-      description: 'An expanded version of the list and table exercise: JSON-driven rendering, TypeScript logic, and viewer/zoom modules.',
-      note: 'A standalone follow-up to “List and table” with TypeScript sources and compiled dist/.',
-      pages: ['List', 'Table'],
-      history: [
-        'Published in the standalone Structured-Data repository',
-        'Imported into the archive shell without altering original files'
-      ]
-    },
-
     'auto-school': {
       title: 'Drive — Auto School',
       description: 'A multi-section driving school promo page with license categories (A/B/C), local illustrations, and JavaScript / TypeScript scripts.',

@@ -441,26 +441,6 @@ window.CATALOG = {
       ]
     },
     {
-      id: "structured-data",
-      category: "personal",
-      title: "Structured Data (список і таблиця)",
-      description: "Розширена версія вправи зі списком і таблицею: динамічний рендеринг із JSON, логіка на TypeScript і модулі перегляду та масштабування.",
-      path: "projects/personal/structured-data",
-      entry: "list.html",
-      status: "live",
-      tech: ["HTML", "CSS", "JavaScript", "TypeScript", "JSON"],
-      origin: { github: "https://github.com/kaemf/Structured-Data" },
-      pages: [
-        { file: "list.html", title: "Список" },
-        { file: "table.html", title: "Таблиця" }
-      ],
-      note: "Окреме продовження вправи «Список і таблиця» із TypeScript-вихідниками та зібраним dist/.",
-      history: [
-        { d: "18.08.2024", t: "Опубліковано в окремому репозиторії Structured-Data" },
-        { d: "13.12.2026", t: "Перенесено до оболонки архіву без зміни оригінальних файлів", archive: true }
-      ]
-    },
-    {
       id: "auto-school",
       category: "personal",
       title: "Автошкола «Драйв»",
